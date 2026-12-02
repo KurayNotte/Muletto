@@ -270,7 +270,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e7dca3d3b4b3d3043b8d4b94970c7ec5, type: 3}
       propertyPath: m_LocalPosition.y
+<<<<<<< HEAD
       value: 0
+=======
+      value: -0.08
+>>>>>>> f11076e6993d51ad7f6c8cd5a2d177fa14e5e1e4
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e7dca3d3b4b3d3043b8d4b94970c7ec5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -307,6 +311,14 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e7dca3d3b4b3d3043b8d4b94970c7ec5, type: 3}
       propertyPath: m_Name
       value: muletto
+      objectReference: {fileID: 0}
+    - target: {fileID: 5868967939624276060, guid: e7dca3d3b4b3d3043b8d4b94970c7ec5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.027
+      objectReference: {fileID: 0}
+    - target: {fileID: 5868967939624276060, guid: e7dca3d3b4b3d3043b8d4b94970c7ec5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.042
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
